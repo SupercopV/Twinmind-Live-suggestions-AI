@@ -1,6 +1,6 @@
 # TwinMind — Live Suggestions
 
-A web app that listens to live audio from your mic and continuously surfaces 3 useful, context-aware AI suggestions based on what's being said — built as a TwinMind engineering assessment submission.
+A web app that listens to live audio from your mic and continuously surfaces 3 useful, context-aware AI suggestions based on what's being said.
 
 ## Live Demo
 
@@ -10,7 +10,7 @@ A web app that listens to live audio from your mic and continuously surfaces 3 u
 
 - **Frontend**: React 18 + Vite (single-page, no backend)
 - **Transcription**: Groq Whisper Large V3 (`whisper-large-v3`)
-- **AI**: Groq `meta-llama/llama-4-maverick-17b-128e-instruct` for suggestions and chat
+- **AI**: Groq `openai/gpt-oss-120b` for suggestions and chat
 - **Styling**: Pure CSS, dark theme matching the reference mockup
 - **Deployment**: Vercel
 
@@ -57,7 +57,7 @@ The chat/detail prompt uses a larger context window and a different system promp
 
 | Setting | Default | Description |
 |---|---|---|
-| Model | `meta-llama/llama-4-maverick-17b-128e-instruct` | Groq model for suggestions + chat |
+| Model | `openai/gpt-oss-120b` | Groq model for suggestions + chat |
 | Refresh interval | 30s | Auto-refresh cadence |
 | Suggestion context | 12 lines | Recent transcript lines for suggestions |
 | Chat context | 30 lines | Recent transcript lines for chat |
